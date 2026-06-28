@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: Epilogue;
+    src: url(Epilogue-VariableFont_wght.ttf);
+}
+h1{
+    line-height: 2.2rem;
+}
+p{
+    font-size: small;
+    line-height: 1.3rem;
+}
+
+.menue{
+   display: flex;
+   gap: 0.5rem;
+   height: 3rem;
+   justify-content: start;  
+   align-items: center;  
+   /* margin-inline-start: 6rem; */
+}
+.menueItems{
+    display: flex; 
+    margin-inline-start: 2rem;
+     gap: 1rem;
+}
+
+body{
+    height: 100vh;
+    font-family:Epilogue Verdana, Geneva, Tahoma, sans-serif ;
+    background-color:  hsl(0, 0%, 97%);
+    cursor: pointer;
+}
+
+.logo{
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin-inline-start:2rem;
+    
+}
+.picture{
+mix-blend-mode: multiply;
+}
+.slogin{
+    margin-inline-start: 4rem;
+}
+.menue li {
+    /* display: block; */
+    list-style-type: none;
+    text-decoration: none;
+}
+
+ul li a{
+   
+   text-decoration: none;
+}
+ul li{
+    list-style-type: none;
+}
+
+.subMenu1{
+    margin-inline-start:-1.5rem ; 
+    background-color: white;
+    height: 8rem;
+    width: 7rem;
+    line-height: 1.8rem;
+    position: absolute;
+    border-radius: 0.7rem;
+    display: none;
+    gap: 3rem;
+
+}
+.subMenu1 li{
+margin-inline-start: 1rem;
+}
+.subMenu2{
+    margin-inline-start:0.5rem ; 
+    height: 7rem;
+    width:7rem;
+    background-color:white;
+    line-height: 1.8rem;
+    position: absolute;
+     border-radius: 0.7rem;
+     display: none;
+}
+.subMenu2 li{
+    margin-inline-start: 1rem;
+}
+
+li a:hover{
+    text-decoration: none;
+}
+.menueItems li:hover{
+    background-color:rgb(192, 190, 190);
+    
+}
+.menueItems li:hover .subMenu1{
+
+display: block; 
+}
+.menueItems li:hover .subMenu2{
+display: block;  
+} 
+.menueLogin{
+    margin-inline-start: 30rem;  
+    gap: 3rem;
+
+}
+
+.menuIcon{
+    position: fixed;
+top:1;
+right: 8rem;
+}
+
+.split{
+    display: flex;
+    margin-block-start: 4rem;
+     margin-inline:8rem 4rem;
+    gap:7rem
+}
+.links{
+    margin-block: 3rem;
+}
+.register{
+    width: 5rem;
+    height: 1.5rem;
+    border: 0.15rem solid black;
+    text-align: center;    
+    border-radius: 0.6rem;
+    margin-inline:29rem -2.5;
+    /* margin-block-start: 1rem; */
+    box-shadow: 0.5rem 0.5rem 0.5rem rgb(96, 96, 96);
+    /* margin-block-start: 1rem; */
+}
+.register:hover{
+    background-color: aliceblue;
+}
+.lrnmore{
+    margin-block-start: 1.5rem;
+    width: 7rem;
+    height: 2.5rem;
+    border-radius: 0.8rem;
+    display: block;
+}
+.lrnmore:hover{
+    background-color: hsl(0, 0%, 7%);
+    color: white;
+}
+.iconLists{
+    display: flex;
+    gap: 2rem;
+}
+.sideBarContainer{
+    
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    right: 0%;
+    width: 15rem;
+    z-index:999 ;
+    background-color: rgba(206, 202, 202, 0.346);
+    line-height: 1.8rem ;
+    box-shadow: -1rem 5rem 2rem rgb(111, 110, 110);
+    backdrop-filter: blur(2rem);
+    display: none;
+}
+.sideBarContainer li{
+    list-style-type: none;
+}
+.sideBar{
+    margin-inline-start: 2rem;
+    margin-block-start: 2rem;
+    
+}
+
+.sideBarContainer button{
+    margin-inline-start:3.4rem ;
+    width:8rem;
+    height: 2rem;
+    color: rgb(17, 17, 17);
+}
+.sSMenu1{
+    background-color: white;
+    height: 8rem;
+    width: 8.2rem;
+    line-height: 1.8rem;
+    position:absolute ;
+    border-radius: 0.7rem;
+    display: none;
+}
+.sSMenu2{
+   background-color: white;
+    height: 8rem;
+    width: 8.2rem;
+    line-height: 1.8rem;
+    position:absolute ;
+    border-radius: 0.7rem;
+    display: none;  
+}
+.sSMenu1 li{
+    margin-inline-start: 1rem;
+}
+.sSMenu2 li{
+    margin-inline-start: 1rem;
+}
+.sideBar li a:hover{
+ background-color: rgb(207, 206, 206);
+}
+
+.sideBar li:hover .sSMenu1{
+     display: block;
+}
+.sideBar li:hover .sSMenu2{ 
+    display: block;
+}
+.sideBar li{
+    display: block;
+}
+.arrowUp{
+    display: none;
+}
+
+.dDown:hover .arrowDown{
+    display: none; 
+  }  
+
+.dDown:hover .arrowUp{
+    display: inline;
+}
+
+@media(max-width: 52em){
+    .hideContent{
+        display:none;
+    }
+    .split{
+        flex-direction: column-reverse;
+    }
+    .menuIcon{
+        display: block;
+        position: fixed;
+        top: 1;
+        right: 2;
+    }
+}
+@media (max-width:42em) {
+    .sideBarContainer{
+        display: block;
+        width: 70%;
+    }
+    .menuIcon{
+        display: block;
+        position: fixed;
+        top: 1;
+        right: 2;
+    }
+}
+
