@@ -55,11 +55,7 @@ body{
 .slogin{
     margin-inline-start: 4rem;
 }
-.menueLogin{
-    margin-inline-start: 14rem;  
-    gap: 3rem;
 
-}
 .attribution{
    
     margin-block-start: 2rem;
@@ -145,13 +141,18 @@ display: none;
 .links{
     margin-block: 3rem;
 }
+.menueLogin{
+    margin-inline-start: 14rem;  
+    gap: 3rem;
+
+}
 .register{
     width: 5rem;
     height: 1.5rem;
     border: 0.15rem solid black;
     text-align: center;    
     border-radius: 0.6rem;
-    margin-inline:35rem -2.5rem;
+    margin-inline:0.2rem -2.5rem;
     /* margin-block-start: 1rem; */
     box-shadow: 0.5rem 0.5rem 0.5rem rgb(96, 96, 96);
     /* margin-block-start: 1rem; */
@@ -196,7 +197,7 @@ display: none;
     backdrop-filter: blur(2rem);
     display: none;
 }
-.sideBarContainer li{
+.sideBarContainer {
     list-style-type: none;
 }
 .sideBar{
