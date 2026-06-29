@@ -9,45 +9,62 @@
     src: url(Epilogue-VariableFont_wght.ttf);
 }
 h1{
-    line-height: 2.2rem;
+    line-height: 3rem;
 }
 p{
     font-size: small;
     line-height: 1.3rem;
 }
+nav{
+    margin-inline-start: 1rem;
+    margin-block-start: 1rem;
+}
 
 .menue{
    display: flex;
    gap: 0.5rem;
-   height: 3rem;
+   height: 1rem;
    justify-content: start;  
    align-items: center;  
-   /* margin-inline-start: 6rem; */
+   margin-inline-start: 1rem;
+   margin-block-start: 3rem;
 }
 .menueItems{
     display: flex; 
-    margin-inline-start: 2rem;
-     gap: 1rem;
+    margin-inline-start: 1rem;
+     gap: 1.5rem;
 }
 
 body{
     height: 100vh;
     font-family:Epilogue Verdana, Geneva, Tahoma, sans-serif ;
-    background-color:  hsl(0, 0%, 97%);
+    background-color:  rgb(247, 247, 247);
     cursor: pointer;
 }
 
 .logo{
     font-size: 1.7rem;
     font-weight: 700;
-    margin-inline-start:2rem;
+    margin-inline-start:1rem;
     
 }
 .picture{
-mix-blend-mode: multiply;
+    width: 100%;
+    mix-blend-mode: multiply;
 }
 .slogin{
     margin-inline-start: 4rem;
+}
+.menueLogin{
+    margin-inline-start: 14rem;  
+    gap: 3rem;
+
+}
+.attribution{
+   
+    margin-block-start: 2rem;
+    margin-inline-start: 10rem;
+    
 }
 .menue li {
     /* display: block; */
@@ -59,9 +76,7 @@ ul li a{
    
    text-decoration: none;
 }
-ul li{
-    list-style-type: none;
-}
+
 
 .subMenu1{
     margin-inline-start:-1.5rem ; 
@@ -106,23 +121,25 @@ display: block;
 .menueItems li:hover .subMenu2{
 display: block;  
 } 
-.menueLogin{
-    margin-inline-start: 30rem;  
-    gap: 3rem;
 
-}
 
 .menuIcon{
-    position: fixed;
-top:1;
-right: 8rem;
+    position: absolute;
+top:3%;
+right: 7rem;
+display: none;
 }
 
 .split{
     display: flex;
-    margin-block-start: 4rem;
-     margin-inline:8rem 4rem;
-    gap:7rem
+    justify-content: space-between;
+    align-items: center;
+    margin-block-start: 3rem;
+     margin-inline:8rem 8rem;
+    gap:2rem
+}
+.passage{
+    width: 100%;
 }
 .links{
     margin-block: 3rem;
@@ -133,7 +150,7 @@ right: 8rem;
     border: 0.15rem solid black;
     text-align: center;    
     border-radius: 0.6rem;
-    margin-inline:29rem -2.5;
+    margin-inline:25rem -2.5;
     /* margin-block-start: 1rem; */
     box-shadow: 0.5rem 0.5rem 0.5rem rgb(96, 96, 96);
     /* margin-block-start: 1rem; */
@@ -153,8 +170,17 @@ right: 8rem;
     color: white;
 }
 .iconLists{
-    display: flex;
-    gap: 2rem;
+    margin-inline-start: 3rem;
+    margin-block-start: 2rem;
+    display:inline-flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1rem;
+    
+}
+.iconLists li{
+    text-decoration: none;
+    list-style-type: none;
 }
 .sideBarContainer{
     
@@ -234,7 +260,7 @@ right: 8rem;
     display: inline;
 }
 
-@media(max-width: 52em){
+@media(max-width: 48rem){
     .hideContent{
         display:none;
     }
@@ -243,21 +269,19 @@ right: 8rem;
     }
     .menuIcon{
         display: block;
-        position: fixed;
-        top: 1;
-        right: 2;
+        left: 20rem;
     }
 }
-@media (max-width:42em) {
+@media (max-width:30rem) {
     .sideBarContainer{
         display: block;
-        width: 70%;
+         width: clamp(200px, 70vw, 100%);
     }
     .menuIcon{
         display: block;
         position: fixed;
-        top: 1;
-        right: 2;
+       top:3%;
+right: 7rem;
     }
 }
 
