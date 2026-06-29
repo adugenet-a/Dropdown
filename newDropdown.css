@@ -12,7 +12,7 @@ h1{
     line-height: 3rem;
 }
 p{
-    font-size: small;
+    font-size: medium;
     line-height: 1.3rem;
 }
 nav{
@@ -140,6 +140,7 @@ display: none;
 }
 .passage{
     width: 100%;
+    
 }
 .links{
     margin-block: 3rem;
@@ -150,7 +151,7 @@ display: none;
     border: 0.15rem solid black;
     text-align: center;    
     border-radius: 0.6rem;
-    margin-inline:25rem -2.5;
+    margin-inline:35rem -2.5rem;
     /* margin-block-start: 1rem; */
     box-shadow: 0.5rem 0.5rem 0.5rem rgb(96, 96, 96);
     /* margin-block-start: 1rem; */
@@ -176,12 +177,11 @@ display: none;
     justify-content: space-around;
     align-items: center;
     gap: 1rem;
+     text-decoration: none;
+    list-style-type: none;
     
 }
-.iconLists li{
-    text-decoration: none;
-    list-style-type: none;
-}
+
 .sideBarContainer{
     
     min-height: 100vh;
@@ -275,7 +275,7 @@ display: none;
 @media (max-width:30rem) {
     .sideBarContainer{
         display: block;
-         width: clamp(200px, 70vw, 100%);
+         width: clamp(13rem, 70vw, 80%);
     }
     .menuIcon{
         display: block;
